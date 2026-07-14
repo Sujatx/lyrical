@@ -22,7 +22,7 @@ def print_lyrics():
 
     for i, line in enumerate(lyrics):
         for char in line:
-            sys.stdout.write(char)
+            typewriter(char)
             sys.stdout.flush()
             time.sleep(0.06)
         print()
