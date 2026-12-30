@@ -25,7 +25,7 @@ for ts, line in zip(timestamps, lyrics):
         time.sleep(wait)
 
     for ch in line:
-        sys.stdout.write(ch)
+        typewriter(ch)
         sys.stdout.flush()
         time.sleep(typing_speed)
     print()
